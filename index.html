@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>테스트</title>
+</head>
+<body>
+
+<form onsubmit="send(event)">
+  <input id="inputText">
+  <button type="submit">전송</button>
+</form>
+
+<p id="result"></p>
+
+<script>
+function send(event) {
+  event.preventDefault();
+
+  const text = document.getElementById("inputText").value;
+
+  document.getElementById("result").innerText =
+    "입력값: " + text;
+}
+</script>
+
+</body>
+</html>
